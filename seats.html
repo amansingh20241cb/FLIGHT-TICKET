@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlightBook - Choose Seat</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-dark bg-primary"><div class="container"><a class="navbar-brand fw-bold" href="index.html">✈️ FlightBook</a></div></nav>
+<main class="container py-4">
+<div id="seatFlightInfo"></div>
+<div class="row g-4">
+<div class="col-lg-8"><div class="seat-card">
+<div class="cockpit">✈ COCKPIT</div>
+<div class="seat-legend"><span><i class="seat available"></i> Available</span><span><i class="seat selected"></i> Selected</span><span><i class="seat occupied"></i> Occupied</span><span><i class="seat premium"></i> Premium</span></div>
+<div id="seatMap" class="seat-map"></div>
+</div></div>
+<div class="col-lg-4"><div class="booking-side">
+<h5>Seat Summary</h5><div id="seatSummary">No seat selected.</div><hr>
+<div class="d-flex justify-content-between"><span>Seat charge</span><strong id="seatPrice">₹0</strong></div>
+<button id="continueSeat" class="btn btn-primary w-100 mt-4" disabled>Continue →</button>
+</div></div>
+</div>
+</main>
+<script src="js/main.js"></script><script src="js/seats.js"></script>
+</body></html>
